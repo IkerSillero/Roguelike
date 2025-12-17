@@ -1,7 +1,8 @@
-Library/  
-Temp/  
-Logs/  
-UserSettings/  
-obj/  
-*.csproj  
-*.sln 
+[Ll]ibrary/
+[Tt]emp/
+[Ll]ogs/
+[Uu]serSettings/
+
+*.csproj
+*.sln
+.vs/
